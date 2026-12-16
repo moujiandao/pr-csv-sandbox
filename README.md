@@ -1,3 +1,3 @@
 # PR CSV Sandbox
 
-GitHub pull request reporting exercise.
+Exports merged GitHub pull requests to CSV.
